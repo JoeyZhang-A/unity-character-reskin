@@ -1,5 +1,7 @@
 # unity-character-reskin
 
+**简体中文** · [English](README.en.md) · [English overview](docs/overview.en.png)
+
 **给 Unity 角色换皮，只重做你选的动作。** 先选角色和动作，再在 Blender 里检查模型和动画，最后决定接入哪些 Unity 场景。
 
 [下载最新版本](https://github.com/JoeyZhang-A/unity-character-reskin/releases/latest) · [查看介绍图](docs/overview.png) · [可编辑 SVG](docs/overview.svg) · [MIT](LICENSE) · 制作者 **Joey**
