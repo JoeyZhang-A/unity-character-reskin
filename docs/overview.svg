@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 2160" width="1440" height="2160" role="img" aria-labelledby="title desc">
+<title id="title">unity-character-reskin · 制作者 Joey</title>
+<desc id="desc">Unity 角色换皮技能的安装方法、Codex 调用示例、六次人工确认和交付内容。</desc>
+<rect x="0" y="0" width="1440" height="2160" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="100" rx="0" fill="#F6F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="99" width="1440" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="88" y="63" fill="#1F2328" font-size="32" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">README.md</text>
+<rect x="84" y="95" width="172" height="6" rx="0" fill="#F78166" stroke="none" stroke-width="1.5"/>
+<text x="1242" y="62" fill="#59636E" font-size="26" font-weight="500" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="end" letter-spacing="0">制作者</text>
+<text x="1355" y="63" fill="#1F2328" font-size="36" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="0">Joey</text>
+<text x="81" y="221" fill="#1F2328" font-size="95" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="-1.35">unity-character-reskin</text>
+<rect x="86" y="267" width="183" height="44" rx="7" fill="#0969DA" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="267" width="102" height="44" rx="7" fill="#303841" stroke="none" stroke-width="1.5"/>
+<rect x="179" y="267" width="9" height="44" rx="0" fill="#303841" stroke="none" stroke-width="1.5"/>
+<text x="137.0" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">Codex</text>
+<text x="228.5" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">Skill</text>
+<rect x="288" y="267" width="189" height="44" rx="7" fill="#B5540A" stroke="none" stroke-width="1.5"/>
+<rect x="288" y="267" width="120" height="44" rx="7" fill="#303841" stroke="none" stroke-width="1.5"/>
+<rect x="399" y="267" width="9" height="44" rx="0" fill="#303841" stroke="none" stroke-width="1.5"/>
+<text x="348.0" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">Blender</text>
+<text x="442.5" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">3D</text>
+<rect x="496" y="267" width="163" height="44" rx="7" fill="#197C4A" stroke="none" stroke-width="1.5"/>
+<rect x="496" y="267" width="95" height="44" rx="7" fill="#303841" stroke="none" stroke-width="1.5"/>
+<rect x="582" y="267" width="9" height="44" rx="0" fill="#303841" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">Unity</text>
+<text x="625.0" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">C#</text>
+<rect x="678" y="267" width="195" height="44" rx="7" fill="#7656B1" stroke="none" stroke-width="1.5"/>
+<rect x="678" y="267" width="120" height="44" rx="7" fill="#303841" stroke="none" stroke-width="1.5"/>
+<rect x="789" y="267" width="9" height="44" rx="0" fill="#303841" stroke="none" stroke-width="1.5"/>
+<text x="738.0" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">License</text>
+<text x="835.5" y="297" fill="white" font-size="23" font-weight="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="0">MIT</text>
+<text x="1354" y="299" fill="#59636E" font-size="30" font-weight="600" font-family="Consolas, Menlo, monospace" text-anchor="end" letter-spacing="0">v1.0.0</text>
+<text x="86" y="383" fill="#1F2328" font-size="36" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">给 Unity 角色换皮，只重做你选的动作。</text>
+<text x="86" y="442" fill="#59636E" font-size="30" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">先选角色和动作，在 Blender 里验收模型与动作，最后决定应用到哪些场景。</text>
+<text x="86" y="546" fill="#1F2328" font-size="43" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">安装与准备</text>
+<text x="1354" y="544" fill="#59636E" font-size="24" font-weight="600" font-family="Consolas, Menlo, monospace" text-anchor="end" letter-spacing="1.6">INSTALLATION</text>
+<rect x="86" y="569" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="86" y="632" fill="#303944" font-size="32" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">解压发布包，将含有 SKILL.md 的技能文件夹放入用户目录下的 .agents/skills/。</text>
+<rect x="86" y="662" width="1268" height="81" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
+<text x="116" y="715" fill="#0550AE" font-size="34" font-weight="600" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">~/.agents/skills/unity-character-reskin/SKILL.md</text>
+<text x="86" y="803" fill="#59636E" font-size="30" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">安装 Blender，并选用与工程匹配的 Unity 版本。若找不到技能，请重启 Codex。</text>
+<text x="86" y="908" fill="#1F2328" font-size="43" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">如何调用</text>
+<text x="1354" y="906" fill="#59636E" font-size="24" font-weight="600" font-family="Consolas, Menlo, monospace" text-anchor="end" letter-spacing="1.6">USAGE</text>
+<rect x="86" y="931" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="86" y="994" fill="#303944" font-size="32" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">在 Codex 中附上参考图或模型，输入 $ 选择技能，把示例路径换成你的工程目录。</text>
+<rect x="86" y="1030" width="1268" height="218" rx="16" fill="#101B2B" stroke="none" stroke-width="1.5"/>
+<text x="126" y="1096" fill="#80CDFF" font-size="45" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">$unity-character-reskin</text>
+<text x="126" y="1159" fill="#F0F6FC" font-size="33" font-weight="500" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">用附件给 D:\Games\SnowRun 里的 Player 换皮。</text>
+<text x="126" y="1212" fill="#F0F6FC" font-size="33" font-weight="500" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">只重做转向和射击，其他动作沿用。动作验收后我再选场景。</text>
+<text x="86" y="1302" fill="#59636E" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">不知道角色名？只提供工程路径，让 Codex 先列出候选角色和动作。</text>
+<text x="86" y="1402" fill="#1F2328" font-size="43" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">六次人工确认</text>
+<text x="1354" y="1400" fill="#59636E" font-size="24" font-weight="600" font-family="Consolas, Menlo, monospace" text-anchor="end" letter-spacing="1.6">WORKFLOW</text>
+<rect x="86" y="1425" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1460" width="1268" height="66" rx="0" fill="#F6F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="1460" width="515" height="66" rx="0" fill="#FFF2DC" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1526" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1573" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">01</text>
+<text x="174" y="1573" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">角色与动作</text>
+<text x="376" y="1573" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">只读扫描角色和动作</text>
+<text x="865" y="1573" fill="#1F2328" font-size="29" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">选角色，指定重做和沿用的动作</text>
+<rect x="86" y="1598" width="1268" height="72" rx="0" fill="#F6F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1598" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1645" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">02</text>
+<text x="174" y="1645" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">角色外观</text>
+<text x="376" y="1645" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">展示正面、侧面和背面</text>
+<text x="865" y="1645" fill="#1F2328" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">确认造型、比例和服饰</text>
+<rect x="86" y="1670" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1717" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">03</text>
+<text x="174" y="1717" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">制作标准</text>
+<text x="376" y="1717" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">建议模型面数和贴图精度</text>
+<text x="865" y="1717" fill="#1F2328" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">两项都确认后，才开始建模</text>
+<rect x="86" y="1742" width="1268" height="72" rx="0" fill="#F6F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1742" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1789" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">04</text>
+<text x="174" y="1789" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">模型验收</text>
+<text x="376" y="1789" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">完成建模、材质和贴图</text>
+<text x="865" y="1789" fill="#1F2328" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">在 Blender 中检查模型完整性</text>
+<rect x="86" y="1814" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1861" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">05</text>
+<text x="174" y="1861" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">动作验收</text>
+<text x="376" y="1861" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">绑定骨骼，适配动作与装备</text>
+<text x="865" y="1861" fill="#1F2328" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">在 Blender 中逐项播放动作</text>
+<rect x="86" y="1886" width="1268" height="72" rx="0" fill="#F6F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1886" width="1268" height="2" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<text x="111" y="1933" fill="#0969DA" font-size="29" font-weight="700" font-family="Consolas, Menlo, monospace" text-anchor="start" letter-spacing="0">06</text>
+<text x="174" y="1933" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">应用场景</text>
+<text x="376" y="1933" fill="#303944" font-size="29" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">核对场景、实例与兼容性</text>
+<text x="865" y="1933" fill="#1F2328" font-size="29" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">选一个、多个场景或暂不接入</text>
+<rect x="350" y="1460" width="2" height="498" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="1460" width="2" height="498" rx="0" fill="#D1D9E0" stroke="none" stroke-width="1.5"/>
+<rect x="86" y="1460" width="1268" height="498" rx="0" fill="none" stroke="#D1D9E0" stroke-width="2"/>
+<text x="111" y="1504" fill="#1F2328" font-size="29" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">阶段</text>
+<text x="376" y="1504" fill="#1F2328" font-size="29" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">Codex 执行</text>
+<text x="865" y="1504" fill="#9A4808" font-size="29" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">人工确认</text>
+<text x="86" y="2025" fill="#1F2328" font-size="30" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">选定场景后，才把角色接入 Unity，逐个场景验证并交付源文件与测试记录。</text>
+<text x="86" y="2087" fill="#59636E" font-size="28" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" letter-spacing="0">直接复用成品且无需改模时，可省略第 2、4 步。返工时只需重新确认受影响的步骤。</text>
+</svg>

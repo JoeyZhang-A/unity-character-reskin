@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 角色换皮"
+  short_description: "先选角色与要重做的动作，在 Blender 验收后再选 Unity 应用场景"
+  default_prompt: "请用 $unity-character-reskin 在 Unity 工程「工程路径」中使用附件角色。先列出角色和动作让我选，再确认三视图、面数和贴图精度。我在 Blender 分别验收模型和动作后，再让我选择要接入的场景。"
